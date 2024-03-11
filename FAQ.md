@@ -6,19 +6,6 @@ Für alle, die keine/wenig Erfahrung mit Informatik hatten und
 
 ### Was wird in der AG gemacht?
 
-Siehe dazu Roadmap
+Einige Themen sind bereits geplant: [🗺️Roadmap](https://github.com/tor-ben/Informatik-Basics/wiki/Roadmap)
+Falls du zu bestimmten Inhalten Wünsche oder Anregungen hast, teile sie gerne mit.
 
-
-***
-
-
-<details>
-<summary>Für wen ist diese AG gedacht?</summary>
-Für alle, die keine/wenig Erfahrung mit Informatik hatten und
-<summary>Was wird in der AG gemacht?</summary>
-Siehe dazu Roadmap
-</details>
-
-
-
-Siehe dazu Roadmap
