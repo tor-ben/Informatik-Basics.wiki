@@ -1,1 +1,1 @@
-[🏡Home](https://github.com/tor-ben/Informatik-Basics/wiki)[⁉️FAQ](https://github.com/tor-ben/Informatik-Basics/wiki/FAQ)
+Informatik AG: [🏡Home](https://github.com/tor-ben/Informatik-Basics/wiki)[⁉️FAQ](https://github.com/tor-ben/Informatik-Basics/wiki/FAQ)
