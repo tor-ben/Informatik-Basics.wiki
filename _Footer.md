@@ -1,1 +1,1 @@
-Was steht im Footer?
+[🏡Home](https://github.com/tor-ben/Informatik-Basics/wiki)[⁉️FAQ](https://github.com/tor-ben/Informatik-Basics/wiki/FAQ)
